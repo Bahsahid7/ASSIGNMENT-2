@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriLink SL | Empowering Sierra Leone Farmers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-green-700 rounded-xl flex items-center justify-center text-white text-2xl">🌾</div>
+                <div class="text-2xl font-bold text-green-800">AgriLink SL</div>
+            </div>
+            <div class="hidden md:flex gap-8 text-lg">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how" class="nav-link">How it Works</a>
+                <a href="#impact" class="nav-link">Impact</a>
+            </div>
+            <a href="#" onclick="showModal()" class="bg-green-700 hover:bg-green-800 text-white px-6 py-3 rounded-2xl font-semibold">Join as Farmer</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-bg min-h-screen flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                Sell Your Harvest Faster.<br>
+                <span class="text-yellow-300">Earn More.</span>
+            </h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-10">
+                The Digital Market Platform connecting Sierra Leone farmers directly to buyers
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <button onclick="showModal()" 
+                        class="bg-white text-green-800 px-10 py-5 rounded-3xl text-lg font-bold hover:scale-105 transition">
+                    Register Free
+                </button>
+                <button onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})"
+                        class="border-2 border-white px-10 py-5 rounded-3xl text-lg font-bold hover:bg-white hover:text-green-800 transition">
+                    Learn More
+                </button>
+            </div>
+            <p class="mt-12 text-sm opacity-80">✅ SDG 2 • SDG 1 • Made for Sierra Leone Farmers</p>
+        </div>
+    </header>
+
+    <!-- Features -->
+    <section id="features" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Built for Sierra Leone Farmers</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow hover:shadow-xl transition">
+                    <div class="text-5xl mb-6">📱</div>
+                    <h3 class="text-2xl font-bold mb-3">Market Prices</h3>
+                    <p class="text-gray-600">Real-time prices from Freetown, Bo, Kenema, Makeni & more. Know your worth before selling.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow hover:shadow-xl transition">
+                    <div class="text-5xl mb-6">🚚</div>
+                    <h3 class="text-2xl font-bold mb-3">Direct Buyers</h3>
+                    <p class="text-gray-600">Connect directly with hotels, exporters, markets and wholesalers. No middlemen.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow hover:shadow-xl transition">
+                    <div class="text-5xl mb-6">🌦️</div>
+                    <h3 class="text-2xl font-bold mb-3">Weather & Advisory</h3>
+                    <p class="text-gray-600">Daily weather forecasts and farming tips in Krio & English.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section id="how" class="py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-12">How AgriLink Works</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="w-16 h-16 mx-auto bg-green-100 rounded-2xl flex items-center justify-center text-3xl mb-4">1</div>
+                    <h4 class="font-bold">Register</h4>
+                    <p class="text-sm text-gray-600">Create profile in 2 minutes</p>
+                </div>
+                <div>
+                    <div class="w-16 h-16 mx-auto bg-green-100 rounded-2xl flex items-center justify-center text-3xl mb-4">2</div>
+                    <h4 class="font-bold">Post Harvest</h4>
+                    <p class="text-sm text-gray-600">Upload your produce</p>
+                </div>
+                <div>
+                    <div class="w-16 h-16 mx-auto bg-green-100 rounded-2xl flex items-center justify-center text-3xl mb-4">3</div>
+                    <h4 class="font-bold">Get Offers</h4>
+                    <p class="text-sm text-gray-600">Receive best price offers</p>
+                </div>
+                <div>
+                    <div class="w-16 h-16 mx-auto bg-green-100 rounded-2xl flex items-center justify-center text-3xl mb-4">4</div>
+                    <h4 class="font-bold">Sell & Earn</h4>
+                    <p class="text-sm text-gray-600">Deliver and get paid</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact -->
+    <section id="impact" class="py-20 bg-green-800 text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-12">Real Impact for Sierra Leone</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div>
+                    <div class="text-6xl font-bold text-yellow-400">+45%</div>
+                    <p class="mt-4">Average Income Increase</p>
+                </div>
+                <div>
+                    <div class="text-6xl font-bold text-yellow-400">12,450</div>
+                    <p class="mt-4">Farmers Registered</p>
+                </div>
+                <div>
+                    <div class="text-6xl font-bold text-yellow-400">8 Districts</div>
+                    <p class="mt-4">Currently Active</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-2xl font-bold text-white mb-2">AgriLink SL</p>
+            <p>Digital Public Good for Sierra Leonean Farmers 🌍</p>
+            <p class="mt-6 text-sm">© 2026 AgriLink SL • Limkokwing University Project</p>
+        </div>
+    </footer>
+
+    <!-- Registration Modal -->
+    <div id="modal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50">
+        <div class="bg-white rounded-3xl p-8 max-w-md w-full mx-4">
+            <h3 class="text-3xl font-bold text-center mb-6">Join AgriLink Today</h3>
+            <button onclick="hideModal()" class="mt-6 w-full bg-green-700 text-white py-4 rounded-2xl font-bold">Submit Application</button>
+        </div>
+    </div>
+
+    <script>
+        function showModal() {
+            document.getElementById('modal').classList.remove('hidden');
+        }
+        function hideModal() {
+            document.getElementById('modal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
